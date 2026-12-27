@@ -52,4 +52,4 @@ workflow.add_conditional_edges(
 
 
 # 6. Compile graph
-app = workflow.compile()
+taskpilot_graph = workflow.compile()
