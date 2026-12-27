@@ -1,6 +1,6 @@
 
 import streamlit as st
-from graph import app as taskpilot_graph
+from graph import taskpilot_graph
 
 st.set_page_config(
     page_title="TaskPilot",
